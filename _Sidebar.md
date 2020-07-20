@@ -1,0 +1,1 @@
+Pour plus de discussion, voir le [framapad](https://mensuel.framapad.org/p/30isjvekmk-9hv2?lang=fr)
