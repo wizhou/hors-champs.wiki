@@ -29,7 +29,7 @@ Je suis un titre 2
 
 ## Les paragraphes
 
-Pour faire un nouveau paragraphe, sautez deux lignes. Pour faire un retour à la ligne (retour chariot), laissez deux espaces à la fin de la phrase. Si vous sautez une ligne sans laissez deux espaces, les deux phrases appartiendront au même paragraphe.
+Pour faire un **nouveau paragraphe**, sautez deux lignes. Pour faire un **retour à la ligne** (retour chariot), laissez deux espaces à la fin de la phrase. Si vous sautez une ligne sans laissez deux espaces, les deux phrases appartiendront au même paragraphe.
 
 ~~~
 Ceci est un premier paragraphe
@@ -43,12 +43,12 @@ En effet, il y a deux espaces après le point de la ligne précédente.
 
 
 Ces deux phrases du quatrième paragraphe ne sont pas coupées.
-Il n'y a pas d'espace après le point de la phrase précéndente.
+Il n'y a pas d'espace après le point de la phrase précédente.
 ~~~
 
 ## L'italique
 
-Pour mettre un morceau de texte en italique, entourez le avec les les symboles `*` ou `_` au choix.
+Pour mettre un morceau de **texte en italique**, entourez le avec les les symboles `*` ou `_` au choix.
 
 ~~~
 Cette phrase possède *deux mots* en italique.
@@ -62,7 +62,7 @@ Cette phrase possède également des mots _en italique_.
 
 ## Le gras
 
-De même que pour l'italique, entourez les mots que vous souhaitez mettre en gras avec deux caractères `*` ou deux caractères `_`.
+De même que pour l'italique, entourez les mots que vous souhaitez **mettre en gras** avec deux caractères `*` ou deux caractères `_`.
 
 ~~~~
 Cette phrase à des choses importantes à **mettre en gras**.
