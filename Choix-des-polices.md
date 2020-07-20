@@ -1,5 +1,3 @@
-# Choix des polices
-
 ## Proposition initiale
 
 La proposition initiale sur le reader est la police [Avara](https://velvetyne.fr/fonts/avara/).
