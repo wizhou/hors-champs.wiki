@@ -73,9 +73,17 @@ Pour celle-ci, nous sommes plus libre. Dans l'ancienne maquette, nous alternions
 
 Pas encore de proposition/
 
-### 3. Texte de labeur (régulière & italique)
+### 3. Titrailles (régulière & italique)
 
-Pas encore de proposition.
+![La Raleway](https://www.theleagueofmoveabletype.com/static/images/fonts/raleway/raleway-2.jpeg)
+
+**Raleway** : est une police sans empatement moderniste. Ses inspirations sont géométrique et néo-grotesque. Elle est très fine de graisse et plutôt élégante pour de l'affichage en titre.
+- 🖥️ <https://www.theleagueofmoveabletype.com/raleway>
+
++ ✅ Elle crée un contraste profond avec les familles de labeur ;
++ ✅ Elle est très lisible, avec un œil très large et une chasse serrée ;
+- 👎(Romain) Je la trouve trop *corporate* (c-à-d. un peu orientée publicité et *packaging*) et mal équilibrée (sans que ça la rende visuellement attrayante).
+
 
 ## Où trouver des polices libres 
 
