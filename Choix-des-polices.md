@@ -71,13 +71,20 @@ Pour celle-ci, nous sommes plus libre. Dans l'ancienne maquette, nous alternions
 
 ### 2. Titres (capitale / minuscule)
 
+![](https://i0.wp.com/www.dafontfree.io/wp-content/uploads/2020/06/Karrik-Sans-Serif-Font-1-1.jpg?resize=610%2C400&ssl=1)
+
 La **KARRIK** ressemble à la AVARA en moins marqué : adaptée aux capitales du titre HORS CHAMP, elle casse un peu les courbes mais moins fortement que l'avara. Très simple, elle imite la manière dont on peut dessiner les capitales d'imprimerie à la main pour faire des affiches et pancartes. 
 
-https://velvetyne.fr/fonts/karrik/
+- 🖥️ <https://velvetyne.fr/fonts/karrik/>
+
+****
+
+![](https://urbanfonts-files.s3.amazonaws.com/samples/50386/60e1fdfed5596b8b51c7aab579c970ee.jpg)
 
 La **Istok web courant** pourrait être un complément à cette première police, mais ajoute une 4ème police et donc alourdit le reader. 
-Elle est sans empattement, coupe en biais les "l" et les "t" et crée un triangle sur la barre du "t" 
-https://fonts.google.com/specimen/Istok+Web?query=istok
+Elle est sans empattement, coupe en biais les "l" et les "t" et crée un triangle sur la barre du "t".
+
+- 🖥️ https://fonts.google.com/specimen/Istok+Web?query=istok>
 
 ### 3. Titrailles (régulière & italique)
 
@@ -101,9 +108,11 @@ La **François One** est une police linéale *gothic*. C'est un travail de reviv
 + ✅ Elle est proche de la police employé pour écrire le titre de Hors-Champs papier, qui est aussi une *gothic*.
 + ✅ Très épaisse, elle propose une association intéressante avec les propositions de labeur, et permet de garder un univers visuel lié à l'imprimerie. (Les *gothic* sont des familles très employée dans la presse pour la titraille). 
 
+****
 
 La **Lack** est très simple ; elle est ronde en capitale et en minuscule et pourrait convenir si on veut une seule police pour le titre et les sous titres 
-https://velvetyne.fr/fonts/lack/
+
+- 🖥️ <https://velvetyne.fr/fonts/lack/>
 
 
 
