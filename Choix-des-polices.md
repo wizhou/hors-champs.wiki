@@ -84,6 +84,17 @@ Pas encore de proposition/
 + ✅ Elle est très lisible, avec un œil très large et une chasse serrée ;
 - 👎(Romain) Je la trouve trop *corporate* (c-à-d. un peu orientée publicité et *packaging*) et mal équilibrée (sans que ça la rende visuellement attrayante).
 
+****
+
+![La François One](https://cdn2.fontsquirrel.com/fnt_imgs/06/f104/59a8c85638111a422810f360fc/sa-720x300.png)
+
+La **François One** est une police linéale *gothic*. C'est un travail de revival de polices populaires aux États-Unis aux XIX<sup>e</sup>, qui est une adaptation du style allemand (diffuseur des polices linéales au XIX<sup>e</sup> et XX<sup>e</sup>), d'où l'emploi du terme *Gothic* en opposition à *Roman* ou *Greek*. Elle est épaisse et efficace, tout en possédant un dessin un peu joueur vu aux terminaisons inclinées des lettres.
+
+- 🖥️ <https://fonts.google.com/specimen/Francois+One>
+
++ ✅ Elle est proche de la police employé pour écrire le titre de Hors-Champs papier, qui est aussi une *gothic*.
++ ✅ Très épaisse, elle propose une association intéressante avec les propositions de labeur, et permet de garder un univers visuel lié à l'imprimerie. (Les *gothic* sont des familles très employée dans la presse pour la titraille). 
+
 
 ## Où trouver des polices libres 
 
