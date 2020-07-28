@@ -73,7 +73,6 @@ Pour celle-ci, nous sommes plus libre. Dans l'ancienne maquette, nous alternions
 
 La **KARRIK** ressemble à la AVARA en moins marqué : adaptée aux capitales du titre HORS CHAMP, elle casse un peu les courbes mais moins fortement que l'avara. Très simple, elle imite la manière dont on peut dessiner les capitales d'imprimerie à la main pour faire des affiches et pancartes. 
 
-HORS CHAMP (POLICE KARRIK)
 https://velvetyne.fr/fonts/karrik/
 
 La **Istok web courant** pourrait être un complément à cette première police, mais ajoute une 4ème police et donc alourdit le reader. 
