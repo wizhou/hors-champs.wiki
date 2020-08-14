@@ -8,5 +8,5 @@
 
 -cette relecture porte une attention particulière à l'homogénéité du numéro : sur le plan de la présentation et de l'ortho-typo, des informations contextuelles (info sur la programmation concernée, titre du film, réal, date de réalisation) et aux choix de présentation (image, hiérarchie des titres, respect des normes bibliographiques, vérification des citations et références, des notes de bas de page, présentation des noms, modes de citation). 
 
--une relecture finale collective est un beau défi qui amènera à discuter de ces principes concrètement - et, finalement, de réfléchir une première fois à ce que signifie ligne éditoriale. Par contre, je pense qu'une décision collective est plus juste, mais 
+-une relecture finale collective est un beau défi qui amènera à discuter de ces principes concrètement - et, finalement, de réfléchir une première fois à ce que signifie ligne éditoriale. Par contre, je pense qu'une décision collective est plus juste, mais également beaucoup plus longue - la relecture finale d'un texte peut prendre entre 10 min et 1h, 2h, ou 3h d'habitude !
 
