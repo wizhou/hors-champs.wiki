@@ -67,7 +67,7 @@ Les **dialogues** sont composés avec un tiret cadratin (code HTML `&mdash;`) et
         
 ***
 
-Les **guillemets** de dialogues et de citation sont les guillements français `« »` (guillemet ouvrant : `&laquo;` guillement fermant : `&raquo;`). Dans le cadre de double ou triple niveau de citation, nous suiveront la méthode avec guillemets apostrophes ou *guillemets anglais* `“…”` (pour les guillement ouvrant `&ldquo;` et guillement fermant `&rdquo;`) et `‘…’` (pour les guillement ouvrant `&lsquo;` et guillement fermant `&rsquo;`). Exemple :
+Les **guillemets** de dialogues et de citation sont les guillemets français `« »` (guillemets ouvrants : `&laquo;` guillemets fermants : `&raquo;`). Dans le cadre de double ou triple niveau de citation, nous suiveront la méthode avec guillemets apostrophes ou *guillemets anglais* `“…”` (pour les guillement ouvrant `&ldquo;` et guillement fermant `&rdquo;`) et `‘…’` (pour les guillement ouvrant `&lsquo;` et guillement fermant `&rsquo;`). Exemple :
   
 - « Quelle farce que cette relecture deux ! »   
 - « Bien que Marie m'ai dit : “Mais crois moi, l’ouvreuse m’a bien précisée : ‘Donnez-moi votre ticket‘ et je le lui ai donné !” Je ne l'ai pas crue. »
@@ -91,9 +91,10 @@ Pour la **ponctuation de la citation**. Sauf ponctuation expressive, on supprime
        
 ***
  
-Pour les **guillements de distanciation**, qui montrent l'ironie, le mépris, la mise à distance ou le détachement, on utilisera les guillemets anglais `“…”` (pour les guillement ouvrant `&ldquo;` et guillement fermant `&rdquo;`) pour éviter toute confusion avec les citations.
+Pour les **guillemets de distanciation**, qui montrent l'ironie, le mépris, la mise à distance ou le détachement, on utilisera de préférence l'italique. Si le contexte demande plus retrait avec le texte, on utilisera les guillemets anglais `“…”` (pour les guillemets ouvrants `&ldquo;` et guillemets fermants `&rdquo;`) pour éviter toute confusion avec les citations.
   
-- Alors “mon chéri”, on utilise un acteur dans un film documentaire ?
+- Alors *mon chéri*, on utilise un acteur dans un film documentaire ? 
+- Alors “mon chéri”, on utilise un acteur dans un film documentaire ? 
         
 ***
 
