@@ -1,0 +1,3 @@
+-cette relecture est la validation de la rédac cheffe, donc l'accord pour la publication. Cela engage la responsabilité du journal vis-à-vis de la loi - dans le cadre du festival, le respect des principes discutés avec Christophe sur le lien avec les Etats-Généraux et les invité·e·s réal, dont les films constituent un enjeu fort. 
+
+-Cette relecture se fait avec une ligne éditoriale en tête, jusqu'à présent guidée par quelques principes : clarté et accessibilité à toustes des articles, souci de la concision, exigence sur le plan scientifique et littéraire (en évitant quelques écueils : redites trop descriptives du film, pas d'envolées lyriques qui font plaisir à l'auteurice du texte
