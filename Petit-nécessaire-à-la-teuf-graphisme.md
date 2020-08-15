@@ -2,8 +2,7 @@
 
 Les **mots étrangers** sont écrit en italique. Par exemple :
   
-- une *batucada*  
-- un *tiramisù*    
+- Elle vécu un *empowerment*  
 - le *reclaim*.
     
 ***
